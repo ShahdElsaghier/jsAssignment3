@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookmark</title>
+  <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <h1 class="title">Book<span class="highlight">marker</span></h1>
+
+  <!-- Error Message Box -->
+  <div id="errorBox" class="hidden">
+    <div class="error-header">
+      <div class="dots">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+      </div>
+      <span id="closeError">&times;</span>
+    </div>
+    <div class="error-content">
+      <p id="errorMessage"></p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="input-box">
+      <label for="bookmarkName">🌐 Site Name</label>
+      <input type="text" id="bookmarkName" placeholder="Bookmark Name" />
+
+      <label for="bookmarkURL">🔗 Site URL</label>
+      <input type="url" id="bookmarkURL" placeholder="Website URL" />
+
+      <button id="addBtn"><i class="fas fa-plus"></i> Add</button>
+    </div>
+
+    <table id="bookmarkTable">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Visit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
